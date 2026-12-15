@@ -1,4 +1,4 @@
-# gomanifold
+# go-manifold
 
 Go bindings for [Manifold](https://github.com/elalish/manifold), a library for
 robust boolean operations on triangle meshes. Vectors, boxes, matrices and paths

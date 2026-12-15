@@ -1,4 +1,4 @@
-module github.com/byte-wright/gomanifold
+module github.com/byte-wright/go-manifold
 
 go 1.26.6
 

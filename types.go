@@ -9,7 +9,7 @@ import "C"
 import (
 	"unsafe"
 
-	_ "github.com/byte-wright/gomanifold/internal/native"
+	_ "github.com/byte-wright/go-manifold/internal/native"
 	"gitlab.com/bytewright/gmath/math64"
 )
 

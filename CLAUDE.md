@@ -1,4 +1,4 @@
-# gomanifold
+# go-manifold
 
 cgo bindings for [Manifold](https://github.com/elalish/manifold) (pinned v4.0.0)
 over its C API (`manifoldc.h`), with gmath `math64` types in the public API.

@@ -9,8 +9,8 @@
 package native
 
 import (
-	_ "github.com/byte-wright/gomanifold/internal/native/upstream/bindings/c"
-	_ "github.com/byte-wright/gomanifold/internal/native/upstream/bindings/c/include/manifold"
-	_ "github.com/byte-wright/gomanifold/internal/native/upstream/include/manifold"
-	_ "github.com/byte-wright/gomanifold/internal/native/upstream/src"
+	_ "github.com/byte-wright/go-manifold/internal/native/upstream/bindings/c"
+	_ "github.com/byte-wright/go-manifold/internal/native/upstream/bindings/c/include/manifold"
+	_ "github.com/byte-wright/go-manifold/internal/native/upstream/include/manifold"
+	_ "github.com/byte-wright/go-manifold/internal/native/upstream/src"
 )

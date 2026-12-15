@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/byte-wright/expect"
-	"github.com/byte-wright/gomanifold"
+	"github.com/byte-wright/go-manifold"
 	"gitlab.com/bytewright/gmath/math64"
 )
 

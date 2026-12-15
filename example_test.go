@@ -3,7 +3,7 @@ package manifold_test
 import (
 	"fmt"
 
-	"github.com/byte-wright/gomanifold"
+	"github.com/byte-wright/go-manifold"
 	"gitlab.com/bytewright/gmath/math64"
 )
 
